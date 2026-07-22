@@ -1,0 +1,37 @@
+user record with full name:alireza amiri and phone number:09129230153 saved. - project1.py - 2026-05-10 17:02:30,044 - INFO
+driver record with user id:1saved. - project1.py - 2026-05-10 17:05:34,364 - INFO
+user record with full name:ali omidi and phone number:0564656 saved. - project1.py - 2026-05-10 20:12:50,163 - INFO
+user record with full name:hamed and phone number:hashemi saved. - project1.py - 2026-05-10 20:13:00,600 - INFO
+user with id:3 deleted. - project1.py - 2026-05-10 20:13:33,823 - CRITICAL
+driver record with user id:2saved. - project1.py - 2026-05-10 20:14:00,688 - INFO
+user record with full name:ali rezaee and phone number:mjk saved. - project1.py - 2026-05-10 20:20:47,560 - INFO
+user record with full name:amir rostami and phone number:446564 saved. - project1.py - 2026-05-14 00:12:33,712 - INFO
+user record with full name:ali and phone number:554162 saved. - project1.py - 2026-05-14 00:12:44,816 - INFO
+user record with full name:abolfazl salehi and phone number:541656254 saved. - project1.py - 2026-05-14 00:12:58,035 - INFO
+driver record with user id:1saved. - project1.py - 2026-05-14 00:13:09,606 - INFO
+passenger record with user id:2saved. - project1.py - 2026-05-14 00:13:48,984 - INFO
+vehicle record with dvriver id:1saved. - project1.py - 2026-05-14 00:14:34,077 - INFO
+driver:1 location updated successfully. - project1.py - 2026-05-14 00:14:53,222 - INFO
+passenger 1 with new location2255,3355 updated successfully. - project1.py - 2026-05-14 00:15:26,796 - INFO
+trip for passenger:1 with driver1 saved. - project1.py - 2026-05-14 00:15:26,810 - INFO
+payment of 20000.0 for trip1 saved. - project1.py - 2026-05-14 00:15:50,063 - INFO
+review saved for trip1 - project1.py - 2026-05-14 00:16:43,568 - INFO
+user record with full name:ali mohammadi and phone number:0956356 saved. - project1.py - 2026-05-14 00:17:59,220 - INFO
+driver record with user id:4saved. - project1.py - 2026-05-14 00:37:01,755 - INFO
+driver:2 location updated successfully. - project1.py - 2026-05-14 00:37:22,035 - INFO
+user record with full name:ali mohammadi and phone number:09129230153 saved. - project1.py - 2026-05-14 00:49:28,303 - INFO
+driver record with user id:1saved. - project1.py - 2026-05-14 00:49:48,329 - INFO
+driver:1 location updated successfully. - project1.py - 2026-05-14 00:50:13,934 - INFO
+user record with full name:hana mogh and phone number:265655665 saved. - project1.py - 2026-05-14 00:51:03,385 - INFO
+passenger record with user id:2saved. - project1.py - 2026-05-14 00:51:26,899 - INFO
+user record with full name:h and phone number:566556 saved. - project1.py - 2026-05-14 00:52:22,470 - INFO
+passenger record with user id:3saved. - project1.py - 2026-05-14 00:52:44,195 - INFO
+user record with full name:ali abbasi and phone number:0912652 saved. - project1.py - 2026-05-15 16:18:38,911 - INFO
+user record with full name:zahra and phone number:08458411215 saved. - project1.py - 2026-05-15 16:18:52,062 - INFO
+user record with full name:amir hoseini and phone number:252565665 saved. - project1.py - 2026-05-15 16:19:05,071 - INFO
+driver record with user id:1saved. - project1.py - 2026-05-15 16:19:14,868 - INFO
+passenger record with user id:2saved. - project1.py - 2026-05-15 16:21:24,376 - INFO
+vehicle record with dvriver id:1saved. - project1.py - 2026-05-15 16:21:43,730 - INFO
+driver:1 location updated successfully. - project1.py - 2026-05-15 16:22:05,531 - INFO
+passenger 1 with new location35.6998,51.3379 updated successfully. - project1.py - 2026-05-15 16:22:26,035 - INFO
+trip for passenger:1 with driver1 saved. - project1.py - 2026-05-15 16:22:26,042 - INFO
